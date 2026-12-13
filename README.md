@@ -17,7 +17,7 @@ int main() {
 <div align="center">
   <b>cs student · logic artist · algorithm programmer</b>
   <br>
-  <sub>finding my lost life, maybe.</sub>
+  <sub>learning...</sub>
 </div>
 
 <br>
@@ -59,26 +59,8 @@ int main() {
     width="320"
     alt="Upcoming Project"
   /> -->
-  Can't List RN!...
+  <p>i don't have any RN</p>
 </div>
-
-
-
-<div align="center">
-  <img src="https://img.shields.io/badge/OS-58E1FF?style=flat-square&logo=hyprland&logoColor=black&labelColor=0a0a0f" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white&labelColor=0a0a0f" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black&labelColor=0a0a0f" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/KDE_Plasma-58E1FF?style=flat-square&logo=kde&logoColor=black&labelColor=0a0a0f" />
-</div>
-
-<br>
 
 ---
 
