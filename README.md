@@ -15,7 +15,7 @@ int main() {
 <br>
 
 <div align="center">
-  <b>cs student · logic artist · algorithm programmer</b>
+  <b>· student ·</b>
   <br>
   <sub>learning...</sub>
 </div>
