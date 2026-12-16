@@ -24,7 +24,7 @@ int main() {
 
 <div align="center">
   <picture>
-    <img src="https://skillicons.dev/icons?i=rust,nextjs,bash,py,cpp,cs,c&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=rust,bash&theme=dark&perline=7" />
   </picture>
 </div>
 
@@ -59,14 +59,14 @@ int main() {
 ---
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Applications-58E1FF?style=flat-square&logo=code&logoColor=black&labelColor=0a0a0f" />
+  <img src="https://img.shields.io/badge/Software-58E1FF?style" />
 </div>
 
 <br>
 
 <div align="center">
   <picture>
-    <img src="https://skillicons.dev/icons?i=blender,unity,neovim,vim,github,git,flutter&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=unity,blender,neovim,vim,flutter&theme=dark&perline=7" />
   </picture>
 </div>
 
