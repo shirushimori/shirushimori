@@ -59,7 +59,7 @@ int main() {
 ---
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Applications-58E1FF?style=flat-square&logo=appimage&logoColor=black&labelColor=0a0a0f" />
+  <img src="https://img.shields.io/badge/Applications-58E1FF?style=flat-square&logo=code&logoColor=black&labelColor=0a0a0f" />
 </div>
 
 <br>
