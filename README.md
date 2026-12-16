@@ -35,8 +35,8 @@ int main() {
 
 <div align="center">
 
-<a href="https://discord.com/users/shirushi_mori">
-  <img src="https://img.shields.io/badge/Discord-しるし-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=0a0a0f" />
+<a href="https://www.instagram.com/shirushi_mori">
+  <img src="https://img.shields.io/badge/Instagram-しるし-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=0a0a0f" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:morishirushi@gmail.com">
@@ -44,7 +44,6 @@ int main() {
 </a>
 
 </div>
----
 
 ## Upcoming Projects
 
