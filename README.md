@@ -39,7 +39,7 @@ int main() {
   <img src="https://img.shields.io/badge/Instagram-しるし-5865F2?style=flat-square&logo=instagram&logoColor=white&labelColor=0a0a0f" />
 </a>
 &nbsp;&nbsp;
-<a href="mailto:morishirushi@gmail.com">
+<a href="https://mailto:morishirushi@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-しるし-764BFF?style=flat-square&logo=gmail&logoColor=white&labelColor=0a0a0f" />
 </a>
 
